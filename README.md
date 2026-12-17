@@ -2,109 +2,120 @@
 
 # Olá, eu sou o Emerson William 👋
 
-### Desenvolvedor Front-end · Desenvolvimento Web · Inteligência Artificial
+### Desenvolvedor Front-end · React · JavaScript
 
-Construo interfaces e aplicações para transformar ideias em soluções úteis.
+Construo aplicações web que resolvem problemas do dia a dia, da interface ao banco de dados.
+
+**Aberto a vagas de estágio e júnior** · São Luís – MA · presencial, híbrido ou remoto
 
 <br>
 
-<a href="https://github.com/silvawillx">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-</a>
-<a href="https://www.linkedin.com/in/silvawillx/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-</a>
+<a href="https://silvawillx.github.io/portfolio-emerson/"><img src="https://img.shields.io/badge/Ver_meu_portfólio-2DD4BF?style=for-the-badge" alt="Ver meu portfólio"></a>
+<a href="https://silvawillx.github.io/portfolio-emerson/curriculo-emerson-william.pdf"><img src="https://img.shields.io/badge/Currículo_em_PDF-334155?style=for-the-badge" alt="Currículo em PDF"></a>
+<a href="https://www.linkedin.com/in/silvawillx/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+
 </div>
 
 ---
 
 ## 👨‍💻 Sobre mim
 
-Sou **Emerson William**, de **São Luís – MA**, e meu foco é o desenvolvimento front-end.
+Sou desenvolvedor front-end e curso **Análise e Desenvolvimento de Sistemas no SENAC**. Antes disso, fiz o curso de **Programador de Sistemas no Senac MA** e a trilha de front-end e back-end da **Rocketseat**.
 
-Desenvolvo sites, landing pages e aplicações web, buscando criar interfaces organizadas, responsivas e fáceis de utilizar. Aprendo colocando a mão no código e construindo projetos que resolvem problemas do dia a dia.
+Também trabalho com **edição de vídeo e copywriting**, e já atuei com **atendimento ao cliente**. Levo isso para o código: penso em quem vai usar a tela, no texto do botão e no que acontece quando algo dá errado.
 
-Também trabalho com **edição de vídeos e copywriting**, experiências que contribuem para meu olhar sobre comunicação, apresentação visual e objetivos de cada produto.
-
-Utilizo **inteligência artificial como apoio ao desenvolvimento**, desde a exploração de ideias até a implementação e revisão de código, buscando compreender e aprimorar as soluções que construo.
-
-- 💻 Desenvolvimento com **HTML, CSS, JavaScript e React**.
-- 🔌 Integração de interfaces com **APIs e serviços externos**.
-- 🎨 Atenção à **responsividade e à experiência do usuário**.
-- 📚 Aprendizado contínuo por meio de projetos práticos.
-
----
-
-## 🛠️ Tecnologias e ferramentas
-
-### Front-end
-
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,bootstrap&theme=dark" alt="HTML, CSS, JavaScript, React, Tailwind CSS e Bootstrap">
-</p>
-
-### Ferramentas e serviços
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,vite,supabase&theme=dark" alt="Git, GitHub, Visual Studio Code, Vite e Supabase">
-</p>
-
-### Conhecimentos complementares
-
-**Consumo de APIs REST · LocalStorage · Styled Components · Copywriting · Edição de vídeos · IA generativa**
+Uso **inteligência artificial como apoio ao desenvolvimento**, da exploração de ideias à revisão de código, buscando compreender e aprimorar as soluções que construo.
 
 ---
 
 ## 🚀 Projetos em destaque
 
-### 📱 Agiopay
+### 💰 AgioPay
 
-Aplicação para gerenciar clientes, empréstimos e pagamentos, com acompanhamento financeiro e integração com Supabase para autenticação e armazenamento de dados.
+<a href="https://agiopay-app.vercel.app/"><img src="https://silvawillx.github.io/portfolio-emerson/assets/agiopay.webp" alt="Tela de entrada do AgioPay" width="560"></a>
 
-**Tecnologias:** React · JavaScript · Vite · Supabase
+Livro-caixa para controlar clientes, empréstimos, parcelas e cobranças.
+
+- **Funciona sem internet:** as baixas ficam em uma fila no aparelho e são enviadas quando a conexão volta.
+- **Dados isolados por usuário** no próprio banco, com Row Level Security no PostgreSQL.
+- **Notificações push** com o resumo diário de cobranças e planos de assinatura integrados ao Asaas.
+
+**Tecnologias:** React · Vite · Tailwind CSS · Supabase · PostgreSQL · Vercel
 
 [🌐 Acessar aplicação](https://agiopay-app.vercel.app/) · [💻 Ver código](https://github.com/silvawillx/agiopay-app)
 
 ---
 
-### 🎬 Rocket Movie
+### 📊 Meu Financeiro
 
-Aplicação para organizar filmes, registrar avaliações e adicionar comentários. Conta com cadastro, login, edição de perfil e uso de tags para facilitar a busca.
+App de finanças pessoais que pode ser instalado no celular (PWA).
 
-**Tecnologias:** React · JavaScript · Styled Components · Axios · React Router
+- **Mostra quanto ainda dá para gastar hoje**, com uma régua que acompanha o mês.
+- Simulador de compras, projeção dos próximos 6 meses e importação de extratos CSV e OFX.
+- **158 testes automatizados** cobrindo regras como faturas, parcelas, projeções e importação.
 
-[💻 Ver front-end](https://github.com/silvawillx/Rocket-movie) · [⚙️ Ver back-end](https://github.com/silvawillx/rocket-movie-be)
+**Tecnologias:** React · Vite · Supabase · Recharts · Vitest
+
+[🌐 Acessar aplicação](https://meu-financeiro-xi-six.vercel.app/) · [💻 Ver código](https://github.com/silvawillx/meu-financeiro)
 
 ---
 
-### ⭐ GitFav
+### 🩺 Hipócrates
 
-Aplicação para consultar e salvar perfis favoritos do GitHub. Permite adicionar e remover usuários, visualizar suas informações e manter a lista salva no navegador.
+Portal de agendamento e atendimento em saúde, projeto em grupo desenvolvido no Senac.
 
-**Tecnologias:** HTML · CSS · JavaScript · GitHub API · LocalStorage
+- **Três perfis de acesso:** paciente, profissional de saúde e recepção, cada um com suas permissões.
+- Agenda com bloqueio de conflitos por profissional e por sala, e acompanhamento do atendimento por etapas.
+- API própria com senhas criptografadas, validação de dados e **36 testes automatizados**.
 
-[💻 Ver código](https://github.com/silvawillx/git-Fav)
+**Tecnologias:** React · Node.js · Express · SQLite · MySQL · Zod
+
+[💻 Ver código](https://github.com/silvawillx/hipocrates-react)
+
+---
+
+### 🎬 Rocket Movie
+
+Aplicação para organizar filmes, dar notas e escrever comentários, com cadastro, login, edição de perfil e tags. Desenvolvida a partir de um desafio da Rocketseat.
+
+**Tecnologias:** React · Styled Components · Axios · Node.js · Express · Knex · JWT
+
+[🌐 Acessar aplicação](https://main--avaliefilme.netlify.app/) · [💻 Ver front-end](https://github.com/silvawillx/Rocket-movie) · [⚙️ Ver back-end](https://github.com/silvawillx/rocket-movie-be)
+
+---
+
+**Projetos menores:** [GitFav](https://github.com/silvawillx/git-Fav) (favoritos do GitHub) · [Clima](https://github.com/silvawillx/Clima-site) (previsão do tempo) · [Focus Timer](https://github.com/silvawillx/Focus-TImer-Dark) (Pomodoro com sons)
+
+➡️ **[Veja mais no meu portfólio](https://silvawillx.github.io/portfolio-emerson/#projetos)**
+
+---
+
+## 🛠️ Tecnologias e ferramentas
+
+**Front-end**
+
+<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,styledcomponents,vite&theme=dark" alt="HTML, CSS, JavaScript, React, Tailwind CSS, Styled Components e Vite">
+
+**Back-end e dados**
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,supabase,postgres,sqlite,mysql,firebase&theme=dark" alt="Node.js, Express, Supabase, PostgreSQL, SQLite, MySQL e Firebase">
+
+**Ferramentas**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,vitest,vercel,netlify&theme=dark" alt="Git, GitHub, Visual Studio Code, Vitest, Vercel e Netlify">
 
 ---
 
 ## 🌱 O que estou aprimorando
 
 - Organização e manutenção de aplicações React.
-- Integração com APIs, autenticação e persistência de dados.
+- Testes automatizados e segurança em aplicações com banco de dados.
 - Acessibilidade e adaptação de interfaces para diferentes telas.
-- Uso de IA no desenvolvimento, com revisão e compreensão do código.
 
 ---
 
 ## 📫 Vamos conversar?
 
-Estou aberto a oportunidades em desenvolvimento web, colaboração em projetos e troca de experiências.
+Procuro minha primeira oportunidade em desenvolvimento web e gosto de trocar ideias sobre projetos.
 
-**[Conecte-se comigo no LinkedIn](https://www.linkedin.com/in/silvawillx/)**  
-**[Explore meus repositórios](https://github.com/silvawillx?tab=repositories)**
-
-<br>
-
-<div align="center">
-  <sub>São Luís – MA · Brasil</sub>
-</div>
+**[Portfólio](https://silvawillx.github.io/portfolio-emerson/)** · **[LinkedIn](https://www.linkedin.com/in/silvawillx/)** · **[Contato](https://silvawillx.github.io/portfolio-emerson/#contato)**
